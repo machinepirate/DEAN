@@ -46,5 +46,23 @@
 * Ported over new model of harmonic delay into gen~
 * Completed stereo reverse delay and simple stereo delay
 * Started porting over and building in RNBO
+* Issues of sound not outputting at all from our gen~ patcher in RNBO
 
 ## Week 11
+* Harmonic Delay worked and completed
+* Finally got RNBO license to work on one of our computers
+* RNBO trouble shooting
+* Discovered major issue in regards to how RNBO processes the voices and ramp in gen~
+* RNBO would abruptly mute voices before finishing their fall due to its automatic voice handling
+* Attempting to find a new way to route voices
+
+## Week 12
+* Continued working on the reverse delay
+* Attempting to find a new way to route voices
+* Found a Cycling 74' package which has code that provides full ADSR envelope for notes
+* replaced ramp with Cycling 74' asdr RNBO Synth Building Blocks patch
+* Finally got a fully functional RNBO export running
+
+## Week 13
+* Finishing touches
+* Finished up website and Post Mortem
